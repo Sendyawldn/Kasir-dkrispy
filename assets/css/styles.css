@@ -1,0 +1,59 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+}
+
+.dropdown-item {
+  color: white;
+}
+
+.dropdown-item:hover {
+  background-color: #ffc107;
+  color: white;
+}
+
+.nav-pills .nav-link {
+  color: white;
+}
+
+.nav-pills .nav-link:hover {
+  background-color: #c82333;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #dc3545;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  height: 94vh;
+  padding: 0;
+}
+
+aside {
+  flex: 0 0 auto;
+  width: 250px;
+  background-color: yellow;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+@media (max-width: 990px) {
+  .container {
+    flex-direction: column;
+    background-color: none;
+  }
+
+  aside {
+    width: 100%;
+  }
+  .content {
+    margin: 0;
+  }
+}
